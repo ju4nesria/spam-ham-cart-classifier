@@ -1,0 +1,19 @@
+Experimento CART - resumen
+Dataset: correos_clasificados.csv
+Ejecuciones: 50
+
+Resumen accuracy:
+  media = 1.0000
+  std  = 1.0000
+  min  = 1.0000
+  max  = 1.0000
+
+Resumen F1:
+  media = 1.0000
+  std  = 0.0000
+  min  = 1.0000
+  max  = 1.0000
+
+Observaciones:
+- Variabilidad puede depender de la proporción train/test y max_depth seleccionados al azar.
+- Para análisis más controlado, fija un conjunto de hiperparámetros o usa validación cruzada estratificada.
